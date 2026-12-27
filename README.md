@@ -24,3 +24,17 @@ flowchart LR
 
 ## Applications
 Electric vehicles · Energy storage · Battery management research
+
+## 📸 Actual Hardware Implementation
+
+### 1. Battery Pack Overview
+![Battery Pack](images/battery-pack-front.jpg)
+
+### 2. DALY Battery Management System
+![DALY BMS](images/bms-module.jpg)
+
+### 3. Internal Cell Connections
+![Battery Cell Connections](images/battery-cell-connections.jpg)
+
+### 4. Complete Battery Assembly
+![Battery Assembly](images/battery-pack-assembly.jpg)
