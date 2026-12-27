@@ -28,13 +28,13 @@ Electric vehicles · Energy storage · Battery management research
 ## 📸 Actual Hardware Implementation
 
 ### 1. Battery Pack Overview
-![Battery Pack](images/battery-pack-front.jpg)
+![Battery Pack](images/battery-pack-front.jpeg)
 
 ### 2. DALY Battery Management System
-![DALY BMS](images/bms-module.jpg)
+![DALY BMS](images/bms-module.jpeg)
 
 ### 3. Internal Cell Connections
-![Battery Cell Connections](images/battery-cell-connections.jpg)
+![Battery Connections](images/battery-cell-connections.jpeg)
 
 ### 4. Complete Battery Assembly
-![Battery Assembly](images/battery-pack-assembly.jpg)
+![Battery Assembly](images/battery-pack-assembly.jpeg)
